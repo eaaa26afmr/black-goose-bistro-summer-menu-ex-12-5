@@ -1,0 +1,33 @@
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+     
+}
+
+h1 {
+    color: cadetblue;
+    font: 400 2.5rem "Julius Sans One", Verdana, sans-serif; 
+}
+
+h2 {
+    font-size: 1rem;
+    
+}
+
+dt {
+    font-weight: bold;
+    
+}
+
+dt strong {
+    font-style: italic; color: tomato;
+}
+
+.price {color: grey;}
+
+#info{
+    color:cadetblue ;
+}
